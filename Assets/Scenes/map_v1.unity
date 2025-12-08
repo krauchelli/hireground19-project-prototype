@@ -1349,6 +1349,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Darrel
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Dove Chemos
@@ -3039,6 +3047,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_12
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Aditya
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Kompten Satu Negeri
@@ -3343,6 +3359,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_13
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Bram
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Trakindo Utama
@@ -4669,6 +4693,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_10
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Maria
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: Job Vacancy St.Carolus
@@ -6372,6 +6404,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_14
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Tammy
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: Getstok
@@ -6535,6 +6575,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_8
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Edwin
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: Indomaret Group
@@ -7815,6 +7863,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Sheryl
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: Sun Life
@@ -8331,6 +8387,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Harlan
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Satria Palma Energi
@@ -8412,6 +8476,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Reina
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Kobelindo Compressors
@@ -9111,6 +9183,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_7
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Lydia
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: Wings
@@ -10405,8 +10485,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4733971c0c93b7e4ebde4f5f5510d88d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  npcID: booth_tech_01
-  npcName: Recruiter Google
+  npcID: booth_9
+  npcName: Reno
   highlightMesh: {fileID: 0}
   talkPromptUI: {fileID: 1140041536}
 --- !u!65 &1357870706
@@ -11812,6 +11892,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_16
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Valerie
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Prospera Perwira Utama
@@ -13090,6 +13178,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Clara
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: ICAN Education Consultant
@@ -13198,6 +13294,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_15
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Livia
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: Euromedica
@@ -13514,6 +13618,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732931539}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_11
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Alena
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: PT Sukses Corp Internasional
@@ -15048,6 +15160,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1733853360}
     m_Modifications:
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcID
+      value: booth_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 371299497445601354, guid: a21af84a3354418408d1848052aea152, type: 3}
+      propertyPath: npcName
+      value: Jordan
+      objectReference: {fileID: 0}
     - target: {fileID: 2659565211882892410, guid: a21af84a3354418408d1848052aea152, type: 3}
       propertyPath: m_text
       value: United Tractors
