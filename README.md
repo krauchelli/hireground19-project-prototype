@@ -111,7 +111,8 @@ Assets/Scripts/
 
 ```json
 {
-  "npc_id": "booth_tech_01",
+  "session_id": "UUID"
+  "npc_id": "booth_01",
   "user_text": "What does a backend engineer do here?"
 }
 ```
@@ -124,7 +125,7 @@ Assets/Scripts/
 
 ```json
 {
-  "npc_id": "booth_tech_01",
+  "npc_id": "booth_01",
   "answer_text": "Our backend engineers design APIs, work with databases, and ensure system performance."
 }
 ```
@@ -171,3 +172,8 @@ git checkout -b "feature/<feature-name>"
 git commit -m "feat: description"
 git push origin "feature/<feature-name>"
 ```
+
+---
+
+## 🧠 LLM Service Repository
+The LLM service used to respond to questions can be viewed in this repository [hireground19-llm-service](https://github.com/FajarRamadhanBBX/hireground19-LLM-service).
